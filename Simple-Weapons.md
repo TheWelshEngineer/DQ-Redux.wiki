@@ -1,7 +1,7 @@
 (Skill blurb here)
 
 The list of Simple Weapons is as follows:  
-# Tier 1 (requiring 10 Strength)  
+### Tier 1 (requiring 10 Strength)  
 * Club  
 * Dart  
 # Tier 2 (requiring 12 Strength)  
