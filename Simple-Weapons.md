@@ -2,16 +2,16 @@
 
 The list of Simple Weapons is as follows:  
 ### Tier 1 (requiring 10 Strength)  
-* Club  
-* Dart  
+* [Club  ](https://github.com/TheWelshEngineer/DQ-Redux/wiki/Club)
+* [Dart  ](https://github.com/TheWelshEngineer/DQ-Redux/wiki/Dart)
 ### Tier 2 (requiring 12 Strength)  
-* Spear  
+* [Spear  ](https://github.com/TheWelshEngineer/DQ-Redux/wiki/Spear)
 ### Tier 3 (requiring 14 Strength)  
-* Quarterstaff  
+* [Quarterstaff  ](https://github.com/TheWelshEngineer/DQ-Redux/wiki/Quarterstaff)
 ### Tier 4 (requiring 16 Strength)  
-* Billhook  
-* Throwing Axe  
+* [Billhook  ](https://github.com/TheWelshEngineer/DQ-Redux/wiki/Billhook)
+* [Throwing Axe  ](https://github.com/TheWelshEngineer/DQ-Redux/wiki/Throwing-Axe)
 ### Tier 5 (requiring 18 Strength)  
-* Greatclub  
+* [Greatclub  ](https://github.com/TheWelshEngineer/DQ-Redux/wiki/Greatclub)
 ### Tier 6 (requiring 20 Strength)  
-* Maul
+* [Maul](https://github.com/TheWelshEngineer/DQ-Redux/wiki/Maul)
