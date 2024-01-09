@@ -1,16 +1,16 @@
 There are a variety of weapons in Dwarf Quest, split across four categories: Simple, Martial, Finesse, and Ranged.
 Players may equip a single weapon in their Weapon slot, and additionally may carry Thrown weapons in any of their six Quickslots.
 
-[Simple Weapons  ](https://github.com/TheWelshEngineer/DQ-Redux/wiki/Simple-Weapons)
+### [Simple Weapons  ](https://github.com/TheWelshEngineer/DQ-Redux/wiki/Simple-Weapons)  
 Simple weapons are melee/thrown weapons which benefit from the Simple Weapons skilltree. Their accuracy and damage are based on the player's Strength score and Simple Weapons skills.
 
-[Martial Weapons  ](https://github.com/TheWelshEngineer/DQ-Redux/wiki/Martial-Weapons)
+### [Martial Weapons  ](https://github.com/TheWelshEngineer/DQ-Redux/wiki/Martial-Weapons)  
 Martial weapons are melee/thrown weapons which benefit from the Martial Weapons skilltree. Their accuracy and damage are based on the player's Strength score and Martial Weapons skills.
 
-[Finesse Weapons  ](https://github.com/TheWelshEngineer/DQ-Redux/wiki/Finesse-Weapons)
+### [Finesse Weapons  ](https://github.com/TheWelshEngineer/DQ-Redux/wiki/Finesse-Weapons)  
 Finesse weapons are melee/thrown weapons which benefit from the Finesse Weapons skilltree. Their accuracy and damage are based on the player's Dexterity score and Finesse Weapons skills.
 
-[Ranged Weapons  ](https://github.com/TheWelshEngineer/DQ-Redux/wiki/Ranged-Weapons)
+### [Ranged Weapons  ](https://github.com/TheWelshEngineer/DQ-Redux/wiki/Ranged-Weapons)  
 Ranged weapons are ranged weapons which benefit from the Ranged Weapons skilltree. Their accuracy and damage are based on the player's Dexterity score and Ranged Weapons skills. Ranged weapons require Ammunition of the appropriate type to make attacks at range. They may be used to make attacks in melee range, but these attacks are equivalent in damage to attacks made without a weapon.
 
 Weapons may also have a variety of traits, listed below:
