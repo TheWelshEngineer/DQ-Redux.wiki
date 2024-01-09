@@ -1,4 +1,4 @@
 Type: Simple Weapon  
-Tier: 5  
+Tier: 4  
 Damage: 1d10  
 Traits: Two-Handed  
