@@ -12,6 +12,6 @@ The list of Simple Weapons is as follows:
 * [Greatclub  ](https://github.com/TheWelshEngineer/DQ-Redux/wiki/Greatclub)
 * [Throwing Axe  ](https://github.com/TheWelshEngineer/DQ-Redux/wiki/Throwing-Axe)
 ### Tier 5 (requiring 18 Strength)  
-* [Mattock  ](https://github.com/TheWelshEngineer/DQ-Redux/wiki/Billhook)
+* [Mattock  ](https://github.com/TheWelshEngineer/DQ-Redux/wiki/Mattock)
 ### Tier 6 (requiring 20 Strength)  
 * [Maul](https://github.com/TheWelshEngineer/DQ-Redux/wiki/Maul)
