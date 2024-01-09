@@ -2,15 +2,15 @@
 
 The list of Finesse Weapons is as follows:  
 ### Tier 1 (requiring 10 Dexterity)  
-* Dagger   
+* [Dagger  ](https://github.com/TheWelshEngineer/DQ-Redux/wiki/Dagger)   
 ### Tier 2 (requiring 12 Dexterity)  
-* Rapier  
+* [Rapier  ](https://github.com/TheWelshEngineer/DQ-Redux/wiki/Rapier)   
 ### Tier 3 (requiring 14 Dexterity)  
-* Falchion  
-* Boomerang  
+* [Falchion  ](https://github.com/TheWelshEngineer/DQ-Redux/wiki/Falchion)   
+* [Boomerang  ](https://github.com/TheWelshEngineer/DQ-Redux/wiki/Boomerang)   
 ### Tier 4 (requiring 16 Dexterity)  
-* Glaive  
+* [Glaive  ](https://github.com/TheWelshEngineer/DQ-Redux/wiki/Glaive)   
 ### Tier 5 (requiring 18 Dexterity)  
-* Paired Blades  
+* [Flamberge  ](https://github.com/TheWelshEngineer/DQ-Redux/wiki/Flamberge)   
 ### Tier 6 (requiring 20 Dexterity)  
-* War Scythe
+* [Paired Blades](https://github.com/TheWelshEngineer/DQ-Redux/wiki/Paired-Blades)   
