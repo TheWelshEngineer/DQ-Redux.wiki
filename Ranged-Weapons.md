@@ -2,15 +2,15 @@
 
 The list of Ranged Weapons is as follows:  
 ### Tier 1 (requiring 10 Dexterity)  
-* Shortbow   
+* [Shortbow  ](https://github.com/TheWelshEngineer/DQ-Redux/wiki/Shortbow)
 ### Tier 2 (requiring 12 Dexterity)  
-* Longbow  
+* [Longbow  ](https://github.com/TheWelshEngineer/DQ-Redux/wiki/Longbow)
 ### Tier 3 (requiring 14 Dexterity)  
-* Light Crossbow  
+* [Light Crossbow  ](https://github.com/TheWelshEngineer/DQ-Redux/wiki/Light-Crossbow)
 ### Tier 4 (requiring 16 Dexterity)  
-* Heavy Crossbow  
-* Hand Crossbow  
+* [Heavy Crossbow  ](https://github.com/TheWelshEngineer/DQ-Redux/wiki/Heavy-Crossbow)
+* [Hand Crossbow  ](https://github.com/TheWelshEngineer/DQ-Redux/wiki/Hand-Crossbow)
 ### Tier 5 (requiring 18 Dexterity)  
-* Flintlock Pistol  
+* [Flintlock Pistol  ](https://github.com/TheWelshEngineer/DQ-Redux/wiki/Flintlock-Pistol)
 ### Tier 6 (requiring 20 Dexterity)  
-* Flintlock Caliver
+* [Flintlock Caliver](https://github.com/TheWelshEngineer/DQ-Redux/wiki/Flintlock-Caliver)
